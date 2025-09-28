@@ -27,3 +27,9 @@ You will receive a folder containing:
 
 ```bash
 cd path/to/apartment-control-docker
+
+## **Access the app in browser:
+
+Frontend: http://localhost:3000
+
+Backend API: http://localhost:8080
